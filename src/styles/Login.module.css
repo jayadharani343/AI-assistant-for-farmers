@@ -1,0 +1,155 @@
+.container {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.leftPanel {
+  flex: 1;
+  background: linear-gradient(135deg, #2d5016 0%, #4a7c2c 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.leftPanel::before {
+  content: '';
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="rgba(255,255,255,0.05)"/></svg>');
+  animation: rotate 20s linear infinite;
+}
+
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.slideContent {
+  z-index: 1;
+  text-align: center;
+  padding: 2rem;
+  animation: slideInLeft 1s ease-out;
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.slideContent h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.slideContent h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  font-weight: 300;
+}
+
+.slideContent p {
+  font-size: 1.3rem;
+  margin: 1rem 0;
+  opacity: 0.9;
+}
+
+.rightPanel {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f5f5;
+}
+
+.formContainer {
+  background: white;
+  padding: 3rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+  width: 400px;
+  animation: slideInRight 1s ease-out;
+  transition: transform 0.5s ease;
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.formContainer.slideRight {
+  transform: scale(1.02);
+}
+
+.formContainer h2 {
+  color: #2d5016;
+  margin-bottom: 2rem;
+  text-align: center;
+  font-size: 2rem;
+}
+
+.formContainer input {
+  width: 100%;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: border 0.3s;
+}
+
+.formContainer input:focus {
+  outline: none;
+  border-color: #2d5016;
+}
+
+.formContainer button {
+  width: 100%;
+  padding: 1rem;
+  background: linear-gradient(135deg, #2d5016 0%, #4a7c2c 100%);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.formContainer button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(45,80,22,0.3);
+}
+
+.toggle {
+  text-align: center;
+  margin-top: 1.5rem;
+  color: #666;
+}
+
+.toggle span {
+  color: #2d5016;
+  cursor: pointer;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.toggle span:hover {
+  color: #4a7c2c;
+}

@@ -1,0 +1,16 @@
+.footer {
+  background: #2d5016;
+  color: white;
+  padding: 2rem 0;
+  margin-top: 3rem;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.container p {
+  margin: 0.5rem 0;
+}

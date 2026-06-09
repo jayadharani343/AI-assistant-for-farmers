@@ -1,0 +1,163 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1;
+  max-width: 1200px;
+  margin: 3rem auto;
+  padding: 2rem;
+  width: 100%;
+}
+
+.main h1 {
+  color: #2d5016;
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+  flex-wrap: wrap;
+}
+
+.tab {
+  padding: 0.7rem 1.8rem;
+  border: 2px solid #2d5016;
+  background: white;
+  color: #2d5016;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.tab:hover {
+  background: #f0f4e8;
+}
+
+.activeTab {
+  padding: 0.7rem 1.8rem;
+  border: 2px solid #2d5016;
+  background: #2d5016;
+  color: white;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.schemeGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 2rem;
+}
+
+.schemeCard {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+  position: relative;
+  transition: transform 0.3s;
+  display: flex;
+  flex-direction: column;
+}
+
+.schemeCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(45,80,22,0.2);
+}
+
+.imageWrapper {
+  width: 100%;
+  height: 120px;
+  background: #f0f4e8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 1rem;
+}
+
+.schemeImage {
+  max-height: 90px;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.badge {
+  position: absolute;
+  top: 130px;
+  right: 1rem;
+  background: #ff6b35;
+  color: white;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+.schemeCard h3 {
+  color: #2d5016;
+  font-size: 1.2rem;
+  margin: 1rem 1.5rem 0.5rem;
+}
+
+.description {
+  color: #666;
+  margin: 0 1.5rem 0.5rem;
+  line-height: 1.6;
+  font-size: 0.9rem;
+}
+
+.schemeCard p {
+  margin: 0.4rem 1.5rem;
+  line-height: 1.6;
+  font-size: 0.9rem;
+}
+
+.schemeCard strong {
+  color: #2d5016;
+}
+
+.deadline {
+  color: #e65100 !important;
+  font-weight: 600;
+}
+
+.applyBtn {
+  display: block;
+  margin: 1rem 1.5rem 1.5rem;
+  padding: 0.8rem;
+  background: linear-gradient(135deg, #2d5016 0%, #4a7c2c 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: transform 0.2s;
+  margin-top: auto;
+}
+
+.applyBtn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
